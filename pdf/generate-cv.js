@@ -36,7 +36,7 @@ const cvData = {
       {
         company: 'Universidad EAM — Laboratorio de Innovación',
         role: 'Desarrollador de Software Full Stack',
-        period: 'Marzo 2025 — Actualidad',
+        period: 'Marzo 2026 — Actualidad',
         location: 'Armenia, Quindío (Híbrido / Remoto)',
         summary: 'Desarrollo de productos de software estratégicos para la institución y soluciones digitales para clientes externos vinculados al ecosistema de innovación. Participación activa en todo el ciclo de vida: arquitectura de software, backend, frontend, cloud (AWS), CI/CD, testing y documentación técnica.',
         achievements: [
@@ -177,7 +177,7 @@ const cvData = {
       {
         company: 'Universidad EAM — Innovation Lab',
         role: 'Full Stack Software Developer',
-        period: 'March 2025 — Present',
+        period: 'March 2026 — Present',
         location: 'Armenia, Quindío (Hybrid / Remote)',
         summary: 'Developing strategic institutional software products and bespoke solutions for external clients through the university innovation ecosystem. Active involvement across the full lifecycle: software architecture, backend, frontend, cloud infrastructure (AWS), CI/CD, testing, and technical documentation.',
         achievements: [

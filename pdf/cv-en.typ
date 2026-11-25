@@ -163,7 +163,7 @@ Software Engineering student at Universidad EAM (7th of 8 semesters) and Technic
       chip("Prisma", "advanced"),
     )
   ],
-  date: "Mar 2025 – Present",
+  date: "Mar 2026 – Present",
   subtitle: "Armenia, Quindío · Hybrid / Remote",
 )
 

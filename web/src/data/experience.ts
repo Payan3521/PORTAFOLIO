@@ -18,7 +18,7 @@ export const experience: ExperienceItem[] = [
     company: 'Universidad EAM — Laboratorio de Innovación',
     logo: '/images/logo-innovacion.png',
     role: { es: 'Desarrollador de Software', en: 'Software Developer' },
-    start: 'Mar 2025',
+    start: 'Mar 2026',
     end: null,
     location: { es: 'Armenia, Quindío (Híbrido/Remoto)', en: 'Armenia, Quindío (Hybrid/Remote)' },
     description: {

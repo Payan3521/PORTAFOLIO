@@ -163,7 +163,7 @@ Estudiante de Ingeniería de Software en la Universidad EAM (7.º de 8 semestres
       chip("Prisma", "advanced"),
     )
   ],
-  date: "Mar 2025 – Actualidad",
+  date: "Mar 2026 – Actualidad",
   subtitle: "Armenia, Quindío · Híbrido / Remoto",
 )
 
